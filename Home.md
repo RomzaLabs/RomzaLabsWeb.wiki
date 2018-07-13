@@ -6,4 +6,4 @@ TODO. Explain what we're all about.
 
 # Resources
 
-TODO
+[Color Scheme](https://github.com/RomzaLabs/RomzaLabsWeb/wiki/Color-Scheme)
